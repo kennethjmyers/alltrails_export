@@ -1,0 +1,18 @@
+# How to get your AllTrails cookie:
+#
+#   1. Log into alltrails.com in Chrome
+#   2. Open DevTools (Cmd+Option+I on Mac, F12 on Windows)
+#   3. Go to the Network tab and refresh the page
+#   4. Click any request to alltrails.com
+#   5. Under "Request Headers", find the "Cookie:" line
+#   6. Copy the entire value (it will be a long string of key=value pairs)
+#   7. Paste it into cookie.txt (replacing any existing content)
+#
+# Example of what it looks like (not real values):
+#
+# _alltrails_session=abc123xyz; datadome=XYZabc123; _ga=GA1.1.123456789.123456789
+#
+# Notes:
+#   - cookie.txt is gitignored and will never be committed
+#   - Cookies expire — if the script fails auth, re-copy from your browser
+#   - Keep cookie.txt private; it grants access to your AllTrails account

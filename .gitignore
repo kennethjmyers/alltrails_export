@@ -1,0 +1,14 @@
+# Credentials
+cookie.txt
+
+# Downloaded tracks (contain location data), wherever --output puts them
+*.gpx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor / OS
+.idea/*
+.DS_Store
