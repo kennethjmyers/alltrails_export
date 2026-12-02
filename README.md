@@ -77,12 +77,19 @@ Once you have your GPX files, you can bulk-upload them to Strava (**NOTE: it hel
 ## Project layout
 
 ```
-main.py                    # entry point (python main.py ...); also runnable as python -m alltrails_export
-alltrails_export/
-├── cli.py                 # argument parsing
-├── downloader.py          # orchestrates login → fetch activities → download
-├── auth.py                # Playwright browser session authenticated with your cookie
-└── client.py              # AllTrails page navigation, activity capture, GPX export
+.
+├── main.py                # entry point: python main.py ... (or python -m alltrails_export ...)
+├── alltrails_export/      # source package
+│   ├── __main__.py        # enables python -m alltrails_export
+│   ├── cli.py             # command-line arguments and date parsing
+│   ├── downloader.py      # reads your cookie → finds activities in range → downloads each GPX
+│   ├── auth.py            # opens the Playwright browser with your cookie; captcha handling
+│   └── client.py          # AllTrails page navigation, activity capture, GPX export
+├── alltrails_gpx/         # default download folder (GPX files are gitignored)
+├── cookie.txt             # your AllTrails cookie; you create this (gitignored)
+├── example_cookie.txt     # instructions for getting your cookie
+├── requirements.txt
+└── LICENSE
 ```
 
 ## License
